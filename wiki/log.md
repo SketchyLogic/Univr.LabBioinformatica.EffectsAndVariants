@@ -1,0 +1,37 @@
+---
+CreatedAt: 2026-06-03
+LastUpdateAt: 2026-06-03
+LastReviewAt: null
+ReviewerIds: [admin]
+OwnerIds: [admin]
+IssueNotes: null
+GeneratedBy: claude-opus-4-8
+---
+
+# Operation log
+
+Append-only record of changes to this wiki.
+
+## 2026-06-03 — Ingest `Effect_Variants_Lab_BionfoII_2022.pdf` (first ingest)
+
+Bootstrapped the wiki and ingested Alejandro Giorgetti's 19-slide deck *Predicting the Effects of Amino Acid Substitutions on Protein Function*. Created the `EffectAndVariants` module.
+
+**Scaffolding**: `wiki/index.md`, `wiki/study_path.md`, `wiki/log.md`.
+
+**Pages (3)**: [[EffectAndVariants]] (module hub), [[predicting-effects-of-aas]] (source summary), [[aas-prediction-methods]] (tool comparison).
+
+**Glossary (27)**:
+- Variants/disease: [[nonsynonymous SNP]], [[synonymous vs nonsynonymous variant]], [[amino acid substitution]], [[Mendelian vs complex disease]], [[purifying selection]], [[OMIM and HGMD]].
+- Why prediction works: [[evolutionary conservation]], [[solvent accessibility]], [[Shannon entropy (conservation)]] (MATH_UNRAVELING).
+- Methods & inputs: [[AAS prediction methods]], [[multiple sequence alignment]], [[position-specific scoring matrix]], [[prediction performance metrics]], [[SIFT]], [[PolyPhen]], [[SNPs3D]], [[PANTHER PSEC]], [[PMUT]], [[TopoSNP]], [[ConSurf]].
+- Homology: [[orthologues vs paralogues]], [[functional subfamilies]].
+- Structural/lab: [[EF-hand motif]], [[calmodulin]], [[conservation scores (CADD GERP PhastCons)]].
+- Case studies: [[POLR3A spastic ataxia]], [[BMP6 iron overload]].
+
+**Exercises (3)**: [[exercise-calmodulin-uniprot]], [[exercise-calmodulin-pymol-structure]], [[exercise-calmodulin-mutation-assessment]].
+
+**Source map**: [[Effect_Variants_Lab_BionfoII_2022]].
+
+**New tags introduced**: MODULE__/EffectAndVariants; PATH__/Bioinformatics/VariantEffects, /PrecisionMedicine, /StructuralBiology.
+
+**Decisions (confirmed with user)**: module tag = `EffectAndVariants`; six tools as separate atomic entries; integrate beyond slides (Shannon entropy math, externally-sourced cool facts); one entry per case study (75-line cap relaxed where needed).
