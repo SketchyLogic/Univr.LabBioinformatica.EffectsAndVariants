@@ -22,17 +22,31 @@
             }
           },
           {
-            "id": "46fd70c343c69289",
+            "id": "bf7b3ae584cd7898",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/pages/EffectAndVariants.md",
+                "file": "wiki/study_path.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "EffectAndVariants"
+              "title": "study_path"
+            }
+          },
+          {
+            "id": "3280e12a29d1c40d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/glossary/Mendelian vs complex disease.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mendelian vs complex disease"
             }
           },
           {
@@ -48,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -121,7 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "wiki/pages/EffectAndVariants.md",
+                "file": "wiki/glossary/nonsynonymous SNP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -131,7 +145,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for EffectAndVariants"
+              "title": "Backlinks for nonsynonymous SNP"
             }
           },
           {
@@ -140,12 +154,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "wiki/pages/EffectAndVariants.md",
+                "file": "wiki/glossary/nonsynonymous SNP.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from EffectAndVariants"
+              "title": "Outgoing links from nonsynonymous SNP"
             }
           },
           {
@@ -183,13 +197,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "wiki/pages/EffectAndVariants.md",
+                "file": "wiki/glossary/Mendelian vs complex disease.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of EffectAndVariants"
+              "title": "Outline of Mendelian vs complex disease"
             }
           }
         ],
@@ -210,12 +224,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "46fd70c343c69289",
+  "active": "3280e12a29d1c40d",
   "lastOpenFiles": [
     "wiki/study_path.md",
     "raw/Effect_Variants_Lab_BionfoII_2022.pdf",
-    "wiki/pages/predicting-effects-of-aas.md",
+    "wiki/glossary/OMIM and HGMD.md",
+    "wiki/glossary/amino acid substitution.md",
+    "wiki/glossary/Possible impacts of a buried AAS.md",
+    "wiki/glossary/Possible impacts of a buried AAS.md.tmp.15712.b0f0db2c113e",
+    "wiki/glossary/solvent accessibility.md",
+    "wiki/glossary/synonymous vs nonsynonymous variant.md",
+    "wiki/glossary/nonsynonymous SNP.md",
     "wiki/pages/EffectAndVariants.md",
+    "wiki/glossary/AAS prediction methods.md",
+    "wiki/pages/predicting-effects-of-aas.md",
     "wiki/index.md",
     "wiki/sourcemaps/Effect_Variants_Lab_BionfoII_2022.md",
     "block-quotes.types.md",
@@ -232,20 +254,12 @@
     "wiki/glossary/exercise-calmodulin-pymol-structure.md",
     "wiki/glossary/exercise-calmodulin-pymol-structure.md.tmp.11320.f9767918ac72",
     "wiki/glossary/exercise-calmodulin-uniprot.md",
-    "wiki/glossary/exercise-calmodulin-uniprot.md.tmp.11320.9d34c5fe5c15",
     "wiki/glossary/BMP6 iron overload.md",
     "wiki/glossary/POLR3A spastic ataxia.md",
     "wiki/glossary/conservation scores (CADD GERP PhastCons).md",
     "wiki/glossary/calmodulin.md",
     "wiki/glossary/EF-hand motif.md",
     "wiki/glossary/functional subfamilies.md",
-    "wiki/glossary/orthologues vs paralogues.md",
-    "wiki/glossary/ConSurf.md",
-    "wiki/glossary/TopoSNP.md",
-    "wiki/glossary/PMUT.md",
-    "wiki/glossary/PANTHER PSEC.md",
-    "wiki/glossary/SNPs3D.md",
-    "wiki/glossary/PolyPhen.md",
-    "wiki/glossary/SIFT.md"
+    "wiki/glossary/orthologues vs paralogues.md"
   ]
 }

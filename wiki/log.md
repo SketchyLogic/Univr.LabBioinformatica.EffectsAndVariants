@@ -12,6 +12,10 @@ GeneratedBy: claude-opus-4-8
 
 Append-only record of changes to this wiki.
 
+## 2026-06-04 — New glossary entry: buried-AAS impacts
+
+Added [[Possible impacts of a buried AAS]] (TYPE Concept/Argument, PATH StructuralBiology, EXAM_PREP) spelling out the three destabilising mechanisms of a substitution at a buried residue (size/steric, buried charge, lost hydrophobicity) and the folding-destabilisation → loss-of-function chain. Grew out of a Q&A on why buried positions are intolerant; complements [[solvent accessibility]] (which states *that* burial is dangerous, not *how*). Linked from `index.md` under "Why prediction works".
+
 ## 2026-06-03 — Ingest `Effect_Variants_Lab_BionfoII_2022.pdf` (first ingest)
 
 Bootstrapped the wiki and ingested Alejandro Giorgetti's 19-slide deck *Predicting the Effects of Amino Acid Substitutions on Protein Function*. Created the `EffectAndVariants` module.

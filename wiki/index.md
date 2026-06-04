@@ -1,6 +1,6 @@
 ---
 CreatedAt: 2026-06-03
-LastUpdateAt: 2026-06-03
+LastUpdateAt: 2026-06-04
 LastReviewAt: null
 ReviewerIds: [admin]
 OwnerIds: [admin]
@@ -30,6 +30,7 @@ Table of contents for this knowledge base. See [[study_path]] for a suggested re
 ### Why prediction works
 - [[evolutionary conservation]] — the strongest predictive signal.
 - [[solvent accessibility]] — buried residues tolerate change poorly.
+- [[Possible impacts of a buried AAS]] — the three ways a buried substitution destabilises the fold.
 - [[Shannon entropy (conservation)]] — per-column conservation as a number (math unravelled).
 
 ### Methods & inputs

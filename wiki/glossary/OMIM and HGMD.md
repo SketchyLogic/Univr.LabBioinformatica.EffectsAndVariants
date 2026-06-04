@@ -33,4 +33,14 @@ They are the reference truth-sets: when the deck says "nonsynonymous changes acc
 OMIM (Mendelian genes & disorders) and HGMD (published disease mutations): the curated truth-sets showing ~half of disease mutations are missense, and the benchmarks for prediction tools.
 
 # Read aloud
-When the deck claims that about half of all known disease-causing mutations are single amino acid changes, where does that number come from? It comes from carefully curated databases of disease variants, and two of the most important are named here. The first is OMIM — the Online Mendelian Inheritance in Man — which is a giant catalogue linking human genes to the genetic disorders they cause, focused on the single-gene, classically inherited diseases. It's free, and in the lab you'll actually look up calmodulin in it. The second is HGMD, the Human Gene Mutation Database, which collects published mutations tied to inherited disease; its full version is a paid resource. These databases do double duty: they're where the "half of disease mutations are missense" figure comes from, and they're also the answer keys we use to train and test our prediction tools, by feeding in mutations we already know are harmful. And here's the charming part — OMIM started life in the 1960s as a box of paper index cards, hand-written and curated by the geneticist Victor McKusick, decades before computers got involved. Today it tracks more than seventeen thousand genes. Keywords: OMIM, HGMD, disease variant databases, benchmark, truth-set, McKusick.
+When the deck claims that about half of all known disease-causing mutations are single amino acid changes, where does that number come from? It comes from carefully curated databases of disease variants, and two of the most important are named here. 
+
+The first is OMIM — the Online Mendelian Inheritance in Man — which is a giant catalogue linking human genes to the genetic disorders they cause, focused on the single-gene, classically inherited diseases. It's free, and in the lab you'll actually look up calmodulin in it. 
+
+The second is HGMD, the Human Gene Mutation Database, which collects published mutations tied to inherited disease; its full version is a paid resource. 
+
+These databases do double duty: they're where the "half of disease mutations are missense" figure comes from, and they're also the answer keys we use to train and test our prediction tools, by feeding in mutations we already know are harmful. 
+
+And here's the charming part — OMIM started life in the 1960s as a box of paper index cards, hand-written and curated by the geneticist Victor McKusick, decades before computers got involved. Today it tracks more than seventeen thousand genes. 
+
+Keywords: OMIM, HGMD, disease variant databases, benchmark, truth-set, McKusick.

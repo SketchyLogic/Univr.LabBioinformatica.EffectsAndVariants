@@ -38,4 +38,15 @@ One amino acid replacing another at a given position (e.g. D130G). It is the uni
 > Not all swaps are equal: the BLOSUM62 substitution matrix — built from millions of aligned residues — scores a Trp→Trp match at +11 but a Trp→Pro swap at −4, quantifying that some substitutions are tens of times rarer in real proteins than others. [source](https://en.wikipedia.org/wiki/BLOSUM)
 
 # Read aloud
-An amino acid substitution is simply one amino acid being swapped for another at a particular spot in a protein. It's the basic thing every tool in this module takes as input: you hand the method a protein and a substitution — written in shorthand like D-130-G — and ask, is this change harmless, or does it break the protein? Let's decode that shorthand. The first letter is the original amino acid, here D for aspartate. The number, 130, is the position along the chain. The last letter, G for glycine, is what it's been changed to. Now, what makes one swap dangerous and another harmless? Two things. First, where it happens — positions that have stayed the same across millions of years of evolution, or that are buried deep in the protein's core, don't tolerate change well. Second, what the swap actually is — turning a small amino acid into a bulky one, or burying an electric charge where there shouldn't be one, or dropping a rigid proline into the middle of a helix, all cause more trouble than a gentle swap between two similar amino acids. And here's the cool part: we can actually measure how unusual each swap is. The BLOSUM matrix, built from millions of real aligned proteins, gives a tryptophan staying a tryptophan a big positive score, but a tryptophan turning into a proline a negative one — because nature almost never lets that happen. Keywords: substitution, D130G notation, conservative versus radical change, physiochemical, BLOSUM.
+An amino acid substitution is simply one amino acid being swapped for another at a particular spot in a protein. 
+
+It's the basic thing every tool in this module takes as input: you hand the method a protein and a substitution — written in shorthand like D-130-G — and ask, is this change harmless, or does it break the protein? 
+
+Let's decode that shorthand. The first letter is the original amino acid, here D for aspartate. The number, 130, is the position along the chain.
+The last letter, G for glycine, is what it's been changed to.
+
+Now, what makes one swap dangerous and another harmless? Two things. First, where it happens — positions that have stayed the same across millions of years of evolution, or that are buried deep in the protein's core, don't tolerate change well. Second, what the swap actually is — turning a small amino acid into a bulky one, or burying an electric charge where there shouldn't be one, or dropping a rigid proline into the middle of a helix, all cause more trouble than a gentle swap between two similar amino acids. 
+
+And here's the cool part: we can actually measure how unusual each swap is. The BLOSUM matrix, built from millions of real aligned proteins, gives a tryptophan staying a tryptophan a big positive score, but a tryptophan turning into a proline a negative one — because nature almost never lets that happen. 
+
+Keywords: substitution, D130G notation, conservative versus radical change, physiochemical, BLOSUM.
