@@ -23,7 +23,7 @@ GeneratedBy: claude-opus-4-8
 - a **structure-based SVM** using ~**15 structural features** (stability, [[solvent accessibility]], packing, etc.), and
 - a **sequence-conservation SVM** using ~5 conservation features.
 
-A **negative score (< 0)** means the substitution is predicted **damaging**. It can also visualise the mutation on the protein structure.
+A **negative score (< 0)** means the substitution is predicted **damaging**. It can also visualize the mutation on the protein structure.
 
 ## Trade-off
 The structure SVM is accurate (FN ~26%, FP ~15%) but has **low coverage (~14%)** — it only works where a structure exists. The sequence SVM trades a little accuracy for much broader coverage (~71%). A clean illustration of the coverage-vs-accuracy tension in [[prediction performance metrics]]. Belongs to the structure branch of [[AAS prediction methods]].

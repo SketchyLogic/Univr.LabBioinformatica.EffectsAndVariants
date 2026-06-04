@@ -32,7 +32,9 @@ The deck's summary points are blunt about this:
 This ties directly to [[purifying selection]]: damaging variants are kept rare, so "rare + predicted damaging" is a powerful filter, while "common" almost always means tolerated.
 
 # TLDR
-Mendelian = one gene, large effect, rare variant — prediction works. Complex = many genes, small effects, common variants — prediction struggles. Tools shine on rare deleterious changes, not common mild ones.
+Mendelian = one gene, large effect, rare variant — prediction works. 
+Complex = many genes, small effects, common variants — prediction struggles. 
+Tools shine on rare deleterious changes, not common mild ones.
 
 > [!Cool] Cool fact
 > OMIM catalogues over **7,000** rare Mendelian phenotypes, yet together they still affect a striking share of people — roughly **1 in 17** individuals is affected by a rare disease at some point in life, most of them genetic. [source](https://www.omim.org/statistics/entry)

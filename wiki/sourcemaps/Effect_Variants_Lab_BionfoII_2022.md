@@ -19,7 +19,7 @@ GeneratedBy: claude-opus-4-8
 | p. 1 | Title (Giorgetti) | [[predicting-effects-of-aas]] | — |
 | p. 2 | Aims: nsSNPs, ~25–30% damaging | [[nonsynonymous SNP]], [[amino acid substitution]] | `Bioinformatics/VariantEffects` |
 | p. 3 | Intro: missense, OMIM/HGMD, nsSNP counts | [[nonsynonymous SNP]], [[synonymous vs nonsynonymous variant]], [[OMIM and HGMD]] | `Bioinformatics/VariantEffects` |
-| p. 4 | Why feasible: conserved (1a) + buried (1b) | [[evolutionary conservation]], [[solvent accessibility]] | `Bioinformatics/SequenceAnalysis`, `Bioinformatics/StructuralBiology` |
+| p. 4 | Why feasible: conserved (1a) + buried (1b) | [[disease vs benign mutation profiles]], [[evolutionary conservation]], [[solvent accessibility]] | `Bioinformatics/VariantEffects`, `Bioinformatics/SequenceAnalysis`, `Bioinformatics/StructuralBiology` |
 | p. 5 | Input flowchart: structure/sequence/annotation | [[AAS prediction methods]] | `Bioinformatics/VariantEffects` |
 | p. 6 | Methods table (6 tools) | [[aas-prediction-methods]], [[SIFT]], [[PolyPhen]], [[SNPs3D]], [[PANTHER PSEC]], [[PMUT]], [[TopoSNP]], [[prediction performance metrics]] | `Bioinformatics/VariantEffects`, `Bioinformatics/Validation` |
 | p. 7 | Homology: orthologues/paralogues | [[orthologues vs paralogues]] | `Bioinformatics/SequenceAnalysis` |
@@ -32,7 +32,7 @@ GeneratedBy: claude-opus-4-8
 | pp. 18–19 | Summary points & future directions | [[predicting-effects-of-aas]] | `Bioinformatics/VariantEffects` |
 
 ## Figures embedded
-- p. 4 — conservation/accessibility plots → [[evolutionary conservation]], [[solvent accessibility]]
+- p. 4 — conservation/accessibility plots (Vitkup et al. 2003, Fig. 5) → [[disease vs benign mutation profiles]], [[evolutionary conservation]], [[solvent accessibility]]
 - pp. 5,10 — prediction flowchart → [[AAS prediction methods]]
 - p. 7 — orthologue/paralogue tree → [[orthologues vs paralogues]]
 - pp. 8–9 — entropy + functional-site mapping → [[functional subfamilies]], [[Shannon entropy (conservation)]]

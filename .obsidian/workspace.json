@@ -8,17 +8,15 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2acbd5507ac253ab",
+            "id": "9b0fd29f53ce0ec3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "wiki/study_path.md",
-                "mode": "source",
-                "source": false
+                "file": "raw/Effect_Variants_Lab_BionfoII_2022.pdf"
               },
-              "icon": "lucide-file",
-              "title": "study_path"
+              "icon": "lucide-file-text",
+              "title": "Effect_Variants_Lab_BionfoII_2022"
             }
           },
           {
@@ -36,21 +34,28 @@
             }
           },
           {
-            "id": "3280e12a29d1c40d",
+            "id": "dfa685e84628ade0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/glossary/Mendelian vs complex disease.md",
+                "file": "wiki/glossary/SNPs3D.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mendelian vs complex disease"
+              "title": "SNPs3D"
             }
-          },
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "025cf6552caa7afd",
+        "type": "tabs",
+        "children": [
           {
-            "id": "9b0fd29f53ce0ec3",
+            "id": "20dec0e8f908579c",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -61,8 +66,7 @@
               "title": "Effect_Variants_Lab_BionfoII_2022"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -197,13 +201,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "wiki/glossary/Mendelian vs complex disease.md",
+                "file": "wiki/glossary/SNPs3D.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Mendelian vs complex disease"
+              "title": "Outline of SNPs3D"
             }
           }
         ],
@@ -224,19 +228,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "3280e12a29d1c40d",
+  "active": "dfa685e84628ade0",
   "lastOpenFiles": [
     "wiki/study_path.md",
+    "wiki/glossary/PolyPhen.md",
+    "wiki/glossary/SIFT.md",
+    "wiki/pages/aas-prediction-methods.md",
+    "wiki/glossary/multiple sequence alignment.md",
+    "wiki/glossary/position-specific scoring matrix.md",
+    "wiki/glossary/AAS prediction methods.md",
+    "wiki/glossary/Shannon entropy (conservation).md",
+    "Untitled.md",
+    "raw/annurev.genom.7.Ng_Henikoff.pdf",
+    "wiki/glossary/solvent accessibility.md",
+    "wiki/glossary/evolutionary conservation.md",
+    "wiki/glossary/disease vs benign mutation profiles.md",
     "raw/Effect_Variants_Lab_BionfoII_2022.pdf",
+    "wiki/glossary/Attachments/vitkup2003.png",
+    "wiki/glossary/Attachments",
+    "wiki/glossary/disease vs benign mutation profiles.md.tmp.28660.4b3d91b4263c",
+    "wiki/glossary/purifying selection.md",
+    "wiki/glossary/Mendelian vs complex disease.md",
     "wiki/glossary/OMIM and HGMD.md",
     "wiki/glossary/amino acid substitution.md",
     "wiki/glossary/Possible impacts of a buried AAS.md",
     "wiki/glossary/Possible impacts of a buried AAS.md.tmp.15712.b0f0db2c113e",
-    "wiki/glossary/solvent accessibility.md",
     "wiki/glossary/synonymous vs nonsynonymous variant.md",
     "wiki/glossary/nonsynonymous SNP.md",
     "wiki/pages/EffectAndVariants.md",
-    "wiki/glossary/AAS prediction methods.md",
     "wiki/pages/predicting-effects-of-aas.md",
     "wiki/index.md",
     "wiki/sourcemaps/Effect_Variants_Lab_BionfoII_2022.md",
@@ -247,19 +266,6 @@
     "wiki/log.md.tmp.11320.ac5d78b47491",
     "wiki/study_path.md.tmp.11320.1ed4598e3829",
     "wiki/index.md.tmp.11320.c34d50536d7d",
-    "wiki/sourcemaps/Effect_Variants_Lab_BionfoII_2022.md.tmp.11320.fc03bfbe7d46",
-    "wiki/sourcemaps",
-    "wiki/glossary/exercise-calmodulin-mutation-assessment.md",
-    "wiki/glossary/exercise-calmodulin-mutation-assessment.md.tmp.11320.5497b9fecf36",
-    "wiki/glossary/exercise-calmodulin-pymol-structure.md",
-    "wiki/glossary/exercise-calmodulin-pymol-structure.md.tmp.11320.f9767918ac72",
-    "wiki/glossary/exercise-calmodulin-uniprot.md",
-    "wiki/glossary/BMP6 iron overload.md",
-    "wiki/glossary/POLR3A spastic ataxia.md",
-    "wiki/glossary/conservation scores (CADD GERP PhastCons).md",
-    "wiki/glossary/calmodulin.md",
-    "wiki/glossary/EF-hand motif.md",
-    "wiki/glossary/functional subfamilies.md",
-    "wiki/glossary/orthologues vs paralogues.md"
+    "wiki/sourcemaps/Effect_Variants_Lab_BionfoII_2022.md.tmp.11320.fc03bfbe7d46"
   ]
 }

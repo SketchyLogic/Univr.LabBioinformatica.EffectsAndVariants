@@ -28,6 +28,7 @@ Table of contents for this knowledge base. See [[study_path]] for a suggested re
 - [[OMIM and HGMD]] — the disease-variant databases.
 
 ### Why prediction works
+- [[disease vs benign mutation profiles]] — how to read the slide-4 graphs (the proof prediction works).
 - [[evolutionary conservation]] — the strongest predictive signal.
 - [[solvent accessibility]] — buried residues tolerate change poorly.
 - [[Possible impacts of a buried AAS]] — the three ways a buried substitution destabilises the fold.

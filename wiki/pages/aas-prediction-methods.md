@@ -21,14 +21,14 @@ All these tools answer the same question — *is this substitution damaging or t
 
 ## Comparison table
 
-| Tool | Main signal | Output | FN / FP error | Note |
-|------|-------------|--------|---------------|------|
-| [[SIFT]] | Sequence homology ([[position-specific scoring matrix\|PSSM]] + Dirichlet priors) | 0 = damaging … 1 = neutral | 31% / 20% | Coverage ~60% |
-| [[PolyPhen]] | Sequence conservation + structure + SWISS-PROT annotation | 0 = neutral … high = damaging | 31% / 9% | Coverage ~81% |
-| [[SNPs3D]] | Two SVMs: structure-based (15 features) + sequence-conservation | Score < 0 = damaging | 26% / 15% (struct) | Low coverage (~14%) for structure SVM |
-| [[PANTHER PSEC]] | HMM protein families | Negative = damaging, positive = gain-of-function | 59% / N/A | High FN; family-based |
-| [[PMUT]] | Neural network (sequence + predicted structure) | 0 = neutral … high = damaging | 21% / 17% | Improves when structure included |
-| [[TopoSNP]] | Topological location (buried / surface / pocket) | Classifies position + conservation | 12% / N/A | Pfam-based conservation |
+| Tool             | Main signal                                                                       | Output                                           | FN / FP error      | Note                                  |
+| ---------------- | --------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------ | ------------------------------------- |
+| [[SIFT]]         | Sequence homology ([[position-specific scoring matrix\|PSSM]] + Dirichlet priors) | 0 = damaging … 1 = neutral                       | 31% / 20%          | Coverage ~60%                         |
+| [[PolyPhen]]     | Sequence conservation + structure + SWISS-PROT annotation                         | 0 = neutral … high = damaging                    | 31% / 9%           | Coverage ~81%                         |
+| [[SNPs3D]]       | Two SVMs: structure-based (15 features) + sequence-conservation                   | Score < 0 = damaging                             | 26% / 15% (struct) | Low coverage (~14%) for structure SVM |
+| [[PANTHER PSEC]] | HMM protein families                                                              | Negative = damaging, positive = gain-of-function | 59% / N/A          | High FN; family-based                 |
+| [[PMUT]]         | Neural network (sequence + predicted structure)                                   | 0 = neutral … high = damaging                    | 21% / 17%          | Improves when structure included      |
+| [[TopoSNP]]      | Topological location (buried / surface / pocket)                                  | Classifies position + conservation               | 12% / N/A          | Pfam-based conservation               |
 
 ## How to read it
 - **Sequence-only tools** (SIFT, PANTHER) need just the protein and an alignment — fast, broad coverage, but blind to 3-D context.

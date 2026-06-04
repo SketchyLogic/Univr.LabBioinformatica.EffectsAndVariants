@@ -1,5 +1,6 @@
 {
   "attachmentFolderPath": "./Attachments",
   "readableLineLength": true,
-  "showLineNumber": true
+  "showLineNumber": true,
+  "alwaysUpdateLinks": true
 }

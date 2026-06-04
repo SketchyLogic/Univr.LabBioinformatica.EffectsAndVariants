@@ -32,7 +32,10 @@ where $p_i$ is the fraction of residues in the column that are of amino-acid typ
 Take one **column** of the alignment — say position 130, read top to bottom across all the species. Count how often each amino acid appears.
 
 - **$p_i$ — the frequency of amino acid $i$.** If 8 of 10 sequences have aspartate (D) and 2 have glutamate (E), then $p_D = 0.8$, $p_E = 0.2$, and every other $p_i = 0$. The $p_i$ form a little probability distribution over the 20 amino acids — they sum to 1.
-- **$\log_2 p_i$ — "surprise" of seeing type $i$.** A rare amino acid (small $p_i$) has a large negative log → it's *surprising*. A common one (large $p_i$, near 1) has a log near 0 → *unsurprising*. Using base 2 means the answer comes out in **bits**.
+- **$\log_2 p_i$ — "surprise" of seeing type $i$.
+	- ** A rare amino acid (small $p_i$) has a large negative log → it's *surprising*. 
+	- A common one (large $p_i$, near 1) has a log near 0 → *unsurprising*. 
+	- Using base 2 means the answer comes out in **bits**.
 - **$p_i \log_2 p_i$ — weight the surprise by how often it actually happens.** We don't care about surprises that never occur, so we multiply by $p_i$. (Terms with $p_i = 0$ contribute 0.)
 - **$\sum$ — add up over all amino-acid types.** This averages the surprise across the whole column.
 - **The minus sign — make it positive.** Logs of numbers below 1 are negative; the leading $-$ flips the sum to a positive score. So **$H \geq 0$** always.

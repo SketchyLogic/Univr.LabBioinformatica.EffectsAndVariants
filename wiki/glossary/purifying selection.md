@@ -6,13 +6,15 @@ tags:
 foundational: 3
 prereqs: 2
 density: 2
-value: 4
+value: 5
 CreatedAt: 2026-06-03
 LastUpdateAt: 2026-06-03
-LastReviewAt: null
-ReviewerIds: [admin]
-OwnerIds: [admin]
-IssueNotes: null
+LastReviewAt:
+ReviewerIds:
+  - admin
+OwnerIds:
+  - admin
+IssueNotes:
 GeneratedBy: claude-opus-4-8
 ---
 
@@ -38,4 +40,15 @@ This is exactly what is observed: nsSNPs predicted to be damaging **tend to have
 Harmful variants reduce fitness, so selection keeps them rare. Predicted-damaging nsSNPs are observed to be rare — population genetics independently validates the predictions.
 
 # Read aloud
-Purifying selection is evolution's clean-up crew. When a variant harms the organism, the individuals carrying it tend to leave fewer descendants, so that variant gets weeded out, or at least held at very low frequency, generation after generation. This gives us a beautiful piece of circular evidence — circular in the good way. Here's the logic. A genuinely damaging amino acid change lowers fitness. Selection therefore keeps it rare in the population. So if our prediction tool flags a batch of variants as damaging, and we then go and check the population and find those very variants are indeed rare, the two completely independent lines of evidence agree. And that's exactly what's seen: the variants the tools call damaging really do tend to be the rare ones. That agreement between a computer prediction and real population frequencies is one of the strongest validations we have that the methods work. It also explains a practical rule of thumb — rare plus predicted-damaging is a powerful filter for disease variants, while a common variant is almost always harmless. And here's the cool part: selection leaves such a clear fingerprint that, just from how often variants appear across hundreds of thousands of people, we can rank how intolerant each gene is to being broken — without ever doing a lab experiment. Keywords: negative selection, minor allele frequency, rare equals deleterious, validation, fitness.
+Purifying selection is evolution's clean-up crew. When a variant harms the organism, the individuals carrying it tend to leave fewer descendants, so that variant gets weeded out, or at least held at very low frequency, generation after generation. 
+
+This gives us a beautiful piece of circular evidence — circular in the good way.
+Here's the logic. A genuinely damaging amino acid change lowers fitness.
+Selection therefore keeps it rare in the population. 
+So if our prediction tool flags a batch of variants as damaging, and we then go and check the population and find those very variants are indeed rare, the two completely independent lines of evidence agree. And that's exactly what's seen: the variants the tools call damaging really do tend to be the rare ones. 
+
+That agreement between a computer prediction and real population frequencies is one of the strongest validations we have that the methods work. It also explains a practical rule of thumb — rare plus predicted-damaging is a powerful filter for disease variants, while a common variant is almost always harmless. 
+
+And here's the cool part: selection leaves such a clear fingerprint that, just from how often variants appear across hundreds of thousands of people, we can rank how intolerant each gene is to being broken — without ever doing a lab experiment. 
+
+Keywords: negative selection, minor allele frequency, rare equals deleterious, validation, fitness.

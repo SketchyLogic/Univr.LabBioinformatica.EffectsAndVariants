@@ -12,6 +12,10 @@ GeneratedBy: claude-opus-4-8
 
 Append-only record of changes to this wiki.
 
+## 2026-06-04 — New glossary entry: disease vs benign mutation profiles
+
+Added [[disease vs benign mutation profiles]] (TYPE Concept/Argument, PATH VariantEffects, EXAM_PREP) — a dedicated read of the slide-4 graphs (Figure 1a/b). Explains the y-axis (relative mutation probability = enrichment, not counts), the two x-axes (conservation/relative entropy and solvent accessibility), the three curves (disease ↑, non-syn benign ↓ with crossover, synonymous benign flat as the null control), and why the separation proves prediction is feasible. Identified the figure's true origin as **Vitkup, Sander & Church (2003), *Genome Biology*, Fig. 5** (the deck relabels it Figure 1). Cross-linked from [[evolutionary conservation]], [[solvent accessibility]], the source map, and `index.md`.
+
 ## 2026-06-04 — New glossary entry: buried-AAS impacts
 
 Added [[Possible impacts of a buried AAS]] (TYPE Concept/Argument, PATH StructuralBiology, EXAM_PREP) spelling out the three destabilising mechanisms of a substitution at a buried residue (size/steric, buried charge, lost hydrophobicity) and the folding-destabilisation → loss-of-function chain. Grew out of a Q&A on why buried positions are intolerant; complements [[solvent accessibility]] (which states *that* burial is dangerous, not *how*). Linked from `index.md` under "Why prediction works".
