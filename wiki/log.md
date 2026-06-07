@@ -12,6 +12,10 @@ GeneratedBy: claude-opus-4-8
 
 Append-only record of changes to this wiki.
 
+## 2026-06-06 — New glossary entry: homologue
+
+Added [[homologue]] (TYPE Concept/Definition, PATH SequenceAnalysis, EXAM_PREP) — the parent concept behind [[orthologues vs paralogues]]: sequences sharing a common ancestor, the basis of a meaningful alignment. Slim by design; flags the classic misconception that homology is a *percentage* (it's binary — the number is % identity) and the twilight-zone cool fact. Linked from [[orthologues vs paralogues]] (now a wiki-link) and `index.md` under "Homology".
+
 ## 2026-06-04 — New glossary entry: disease vs benign mutation profiles
 
 Added [[disease vs benign mutation profiles]] (TYPE Concept/Argument, PATH VariantEffects, EXAM_PREP) — a dedicated read of the slide-4 graphs (Figure 1a/b). Explains the y-axis (relative mutation probability = enrichment, not counts), the two x-axes (conservation/relative entropy and solvent accessibility), the three curves (disease ↑, non-syn benign ↓ with crossover, synonymous benign flat as the null control), and why the separation proves prediction is feasible. Identified the figure's true origin as **Vitkup, Sander & Church (2003), *Genome Biology*, Fig. 5** (the deck relabels it Figure 1). Cross-linked from [[evolutionary conservation]], [[solvent accessibility]], the source map, and `index.md`.

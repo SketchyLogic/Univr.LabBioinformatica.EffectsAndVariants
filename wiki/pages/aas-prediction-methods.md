@@ -1,6 +1,6 @@
 ---
 CreatedAt: 2026-06-03
-LastUpdateAt: 2026-06-03
+LastUpdateAt: 2026-06-04
 LastReviewAt: null
 ReviewerIds: [admin]
 OwnerIds: [admin]
@@ -34,6 +34,14 @@ All these tools answer the same question — *is this substitution damaging or t
 - **Sequence-only tools** (SIFT, PANTHER) need just the protein and an alignment — fast, broad coverage, but blind to 3-D context.
 - **Structure-aware tools** (PolyPhen, SNPs3D, TopoSNP) add [[solvent accessibility]], pockets, and packing — more accurate where a structure exists, but coverage is limited by structural data.
 - **No tool is best on every metric.** Low FN ≠ low FP. The future-directions slide argues for *combining* predictors.
+
+## After AlphaFold — what still holds (2024)
+AlphaFold now predicts a structure for **almost every protein**, so the *"needs a structure → low coverage"* penalty (SNPs3D's ~14%) is largely **gone**. But the table isn't obsolete:
+
+- It predicts the **wild-type** fold, not how a mutation destabilises it — AlphaFold is *not* a ΔΔG (stability) predictor. Mutate one residue and it re-predicts the same fold.
+- The **FN ↔ FP** trade-off is statistical, not a data problem — no better structure removes it.
+
+Modern predictors like [[AlphaMissense]] bake the structure *into* the model, blurring the old sequence-vs-structure split.
 
 ## Related pages
 - [[predicting-effects-of-aas]] · [[EffectAndVariants]]

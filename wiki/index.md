@@ -45,9 +45,11 @@ Table of contents for this knowledge base. See [[study_path]] for a suggested re
 - [[PANTHER PSEC]] — HMM-family conservation; gain-of-function aware.
 - [[PMUT]] — neural-network predictor.
 - [[TopoSNP]] — buried / surface / pocket classifier.
+- [[aas-tools-comparison]]
 - [[ConSurf]] — maps conservation onto the structure.
 
 ### Homology
+- [[homologue]] — sequences sharing a common ancestor; homology is yes/no, not a percentage.
 - [[orthologues vs paralogues]] — speciation vs duplication; which sequences to align.
 - [[functional subfamilies]] — specificity-determining positions within a family.
 

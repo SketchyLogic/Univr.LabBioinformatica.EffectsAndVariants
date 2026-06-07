@@ -4,23 +4,23 @@
     "type": "split",
     "children": [
       {
-        "id": "07c172ea5351000f",
+        "id": "025cf6552caa7afd",
         "type": "tabs",
         "children": [
           {
-            "id": "9b0fd29f53ce0ec3",
+            "id": "0ea2d3359f2a4992",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "raw/Effect_Variants_Lab_BionfoII_2022.pdf"
+                "file": "raw/annurev.genom.7.Ng_Henikoff.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Effect_Variants_Lab_BionfoII_2022"
+              "title": "annurev.genom.7.Ng_Henikoff"
             }
           },
           {
-            "id": "bf7b3ae584cd7898",
+            "id": "20dec0e8f908579c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -34,36 +34,17 @@
             }
           },
           {
-            "id": "dfa685e84628ade0",
+            "id": "ed96a0a60640d79d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/glossary/SNPs3D.md",
+                "file": "wiki/glossary/calmodulin.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SNPs3D"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
-        "id": "025cf6552caa7afd",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "20dec0e8f908579c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "raw/Effect_Variants_Lab_BionfoII_2022.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Effect_Variants_Lab_BionfoII_2022"
+              "title": "calmodulin"
             }
           }
         ]
@@ -201,13 +182,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "wiki/glossary/SNPs3D.md",
+                "file": "raw/annurev.genom.7.Ng_Henikoff.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of SNPs3D"
+              "title": "Outline of annurev.genom.7.Ng_Henikoff"
             }
           }
         ],
@@ -215,7 +196,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 291.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -228,22 +209,32 @@
       "bases:Create new base": false
     }
   },
-  "active": "dfa685e84628ade0",
+  "active": "0ea2d3359f2a4992",
   "lastOpenFiles": [
     "wiki/study_path.md",
+    "raw/annurev.genom.7.Ng_Henikoff.pdf",
+    "raw/Effect_Variants_Lab_BionfoII_2022.pdf",
+    "wiki/glossary/calmodulin.md",
+    "wiki/glossary/functional subfamilies.md",
+    "wiki/glossary/orthologues vs paralogues.md",
+    "wiki/glossary/homologue.md",
+    "wiki/log.md.tmp.28164.1c840ccfad97",
+    "wiki/glossary/homologue.md.tmp.28164.bb1361ada5bd",
+    "wiki/pages/aas-prediction-methods.md",
+    "wiki/index.md",
+    "aas-tools-comparison.md",
+    "aas-tools-comparison.md.tmp.28164.cf5d200af494",
+    "wiki/glossary/PMUT.md",
+    "wiki/glossary/SNPs3D.md",
     "wiki/glossary/PolyPhen.md",
     "wiki/glossary/SIFT.md",
-    "wiki/pages/aas-prediction-methods.md",
     "wiki/glossary/multiple sequence alignment.md",
     "wiki/glossary/position-specific scoring matrix.md",
     "wiki/glossary/AAS prediction methods.md",
     "wiki/glossary/Shannon entropy (conservation).md",
-    "Untitled.md",
-    "raw/annurev.genom.7.Ng_Henikoff.pdf",
     "wiki/glossary/solvent accessibility.md",
     "wiki/glossary/evolutionary conservation.md",
     "wiki/glossary/disease vs benign mutation profiles.md",
-    "raw/Effect_Variants_Lab_BionfoII_2022.pdf",
     "wiki/glossary/Attachments/vitkup2003.png",
     "wiki/glossary/Attachments",
     "wiki/glossary/disease vs benign mutation profiles.md.tmp.28660.4b3d91b4263c",
@@ -254,18 +245,7 @@
     "wiki/glossary/Possible impacts of a buried AAS.md",
     "wiki/glossary/Possible impacts of a buried AAS.md.tmp.15712.b0f0db2c113e",
     "wiki/glossary/synonymous vs nonsynonymous variant.md",
-    "wiki/glossary/nonsynonymous SNP.md",
-    "wiki/pages/EffectAndVariants.md",
-    "wiki/pages/predicting-effects-of-aas.md",
-    "wiki/index.md",
-    "wiki/sourcemaps/Effect_Variants_Lab_BionfoII_2022.md",
-    "block-quotes.types.md",
-    "CLAUDE.md",
-    "wiki/log.md",
     "wiki/log.md.tmp.11320.32ff17af5f12",
-    "wiki/log.md.tmp.11320.ac5d78b47491",
-    "wiki/study_path.md.tmp.11320.1ed4598e3829",
-    "wiki/index.md.tmp.11320.c34d50536d7d",
-    "wiki/sourcemaps/Effect_Variants_Lab_BionfoII_2022.md.tmp.11320.fc03bfbe7d46"
+    "wiki/log.md.tmp.11320.ac5d78b47491"
   ]
 }
